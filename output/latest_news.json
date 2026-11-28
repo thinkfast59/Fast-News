@@ -1,15 +1,15 @@
 {
   "news": {
-    "id": "0788c134a18a48a051a582034096466720d68070b35dcd6bd5708c7142265e42",
-    "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Middle East news",
-    "summary": "An airstrike in the Yemeni capital Sanaa early Saturday wounded at least 15 people, according to the Iran-backed Houthis, and another strike in a Red Sea port city ignited a fire at a power plant.",
-    "link": "https://www.pbs.org/newshour/world/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-middle-east-news",
-    "image_url": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-11-28T103002Z_427415069_RC2WWOASQ1Q0_RTRMADP_3_IRAN-CRISIS-YEMEN-STRIKE-1024x683.jpg",
-    "source": "PBS News Hour - The Latest",
-    "feed_url": "https://www.pbs.org/newshour/feeds/rss/headlines",
-    "published_at": "2026-11-28T15:53:36+00:00"
+    "id": "94f5edaa52eb850363507aeb692519b25382280d5143d925e0a3b4a74faa6867",
+    "title": "Thousands Remain Without Power After Thanksgiving Day Storm",
+    "summary": "More than 85,000 customers on the East Coast were without electricity on Saturday, days after the powerful storm toppled trees and power lines.",
+    "link": "https://www.nytimes.com/2026/11/28/us/thanksgiving-storm-power-outages-east-coast.html",
+    "image_url": "https://static01.nyt.com/images/2026/11/28/multimedia/28xp-power-wqvb/28xp-power-wqvb-mediumSquareAt3X.jpg",
+    "source": "NYT > U.S. News",
+    "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml",
+    "published_at": "2026-11-28T20:24:34+00:00"
   },
-  "video": "output/20261128_181559_Doctors_Without_Borders_condemns_Israeli_strike_that_killed_2_Gaza_staff_and_oth.mp4",
-  "caption": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Middle East news\n\nWatch the latest update from World Pulse Daily.\n\n#WorldPulseDaily #USNews #WorldNews #BreakingNews #NewsUpdate #LatestNews",
+  "video": "output/20261128_234741_Thousands_Remain_Without_Power_After_Thanksgiving_Day_Storm.mp4",
+  "caption": "Thousands Remain Without Power After Thanksgiving Day Storm\n\nWatch the latest update from World Pulse Daily.\n\n#WorldPulseDaily #USNews #WorldNews #BreakingNews #NewsUpdate #LatestNews",
   "telegram": null
 }
