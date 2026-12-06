@@ -1,15 +1,15 @@
 {
   "news": {
-    "id": "b1289cebba5027d11f1ed756d0119c8b795bc14424a7ecf457092bebe30a390b",
-    "title": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
-    "summary": "A 48-year-old man is in critical but stable condition after being shot by an Immigration and Customs Enforcement officer in San Antonio, Texas",
-    "link": "https://abcnews.com/US/wireStory/man-shot-ice-san-antonio-critical-stable-condition-138693105",
-    "image_url": "https://i.abcnewsfe.com/a/afe1db19-eabc-41c7-aa1a-bc809f4360c6/wirestory_04e85d12fea58c2d53f00433926b6fb2_16x9.jpg?w=1600",
-    "source": "ABC News: US",
-    "feed_url": "https://abcnews.go.com/abcnews/usheadlines",
-    "published_at": "2026-12-05T19:53:55+00:00"
+    "id": "c53b4f29007386ac5f7283936e107226d454d7f23ac0bd137b78a2d45e46cbb6",
+    "title": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
+    "summary": "Nidal Malik Hasan, the former Army psychiatrist who killed 13 people in 2009, was shot to death at Fort Hood in Texas.",
+    "link": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
+    "image_url": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-hasan-HFO-topart-01-cjlz/05dc-hasan-HFO-topart-01-cjlz-mediumSquareAt3X.jpg",
+    "source": "NYT > U.S. News",
+    "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml",
+    "published_at": "2026-12-06T00:31:13+00:00"
   },
-  "video": "output/20261205_220146_Man_shot_by_ICE_in_San_Antonio_in_critical_but_stable_condition_Hispanic_civil_r.mp4",
-  "caption": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says\n\nWatch the latest update from World Pulse Daily.\n\n#WorldPulseDaily #USNews #WorldNews #BreakingNews #NewsUpdate #LatestNews",
+  "video": "output/20261206_104629_Nidal_Hasan_Fort_Hood_Shooter_Is_Executed_by_Firing_Squad.mp4",
+  "caption": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad\n\nWatch the latest update from World Pulse Daily.\n\n#WorldPulseDaily #USNews #WorldNews #BreakingNews #NewsUpdate #LatestNews",
   "telegram": null
 }
