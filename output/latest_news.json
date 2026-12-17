@@ -1,15 +1,15 @@
 {
   "news": {
-    "id": "28d2527e443066ad28e6a0363315904dd02fe8319458d28d8855163c4b06a532",
-    "title": "Senate Bids Farewell to Mitch McConnell After Historic Tenure",
-    "summary": "The longest-serving leader drove a reshaping of the Supreme Court and used arcane rules to partisan advantage, crafting a disputed legacy in an institution he revered.",
-    "link": "https://www.nytimes.com/2026/12/16/us/politics/senate-bids-farewell-to-mitch-mcconnell.html",
-    "image_url": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-mcconnell-kwvq/16dc-mcconnell-kwvq-mediumSquareAt3X.jpg",
+    "id": "cad48e170068a6753071b99a3b311d5f8898a3e921c681f764c220978cd1f265",
+    "title": "Congress Clears Veterans Bill After Bitter Funding Fight",
+    "summary": "Legislation giving combat-injured veterans their full retirement pay passed the House after lawmakers brokered a bipartisan deal.",
+    "link": "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
+    "image_url": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-veterans-mvhq/16dc-veterans-mvhq-mediumSquareAt3X.jpg",
     "source": "NYT > U.S. > Politics",
     "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
-    "published_at": "2026-12-16T23:37:16+00:00"
+    "published_at": "2026-12-17T07:40:31+00:00"
   },
-  "video": "output/20261217_001636_Senate_Bids_Farewell_to_Mitch_McConnell_After_Historic_Tenure.mp4",
-  "caption": "Senate Bids Farewell to Mitch McConnell After Historic Tenure\n\nWatch the latest update from World Pulse Daily.\n\n#WorldPulseDaily #USNews #WorldNews #BreakingNews #NewsUpdate #LatestNews",
+  "video": "output/20261217_082352_Congress_Clears_Veterans_Bill_After_Bitter_Funding_Fight.mp4",
+  "caption": "Congress Clears Veterans Bill After Bitter Funding Fight\n\nWatch the latest update from World Pulse Daily.\n\n#WorldPulseDaily #USNews #WorldNews #BreakingNews #NewsUpdate #LatestNews",
   "telegram": null
 }
