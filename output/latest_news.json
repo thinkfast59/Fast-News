@@ -1,15 +1,15 @@
 {
   "news": {
-    "id": "cad48e170068a6753071b99a3b311d5f8898a3e921c681f764c220978cd1f265",
-    "title": "Congress Clears Veterans Bill After Bitter Funding Fight",
-    "summary": "Legislation giving combat-injured veterans their full retirement pay passed the House after lawmakers brokered a bipartisan deal.",
-    "link": "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
-    "image_url": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-veterans-mvhq/16dc-veterans-mvhq-mediumSquareAt3X.jpg",
-    "source": "NYT > U.S. > Politics",
-    "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
-    "published_at": "2026-12-17T07:40:31+00:00"
+    "id": "75b39fb667c950260e2822e73f0e11427b15736f51611e55b1e5a69541936324",
+    "title": "When did a GOP Congress last override a Republican president’s veto?",
+    "summary": "The U.S. Constitution gives the president power to veto congressional legislation, and Congress can override a veto as a check on executive power. Rarely has a president’s veto been overridden by Congress, especially when his own party holds control of both chambers. There have been 1,533 regular vetoes since 1789, and only 112 vetoes have…",
+    "link": "https://thehill.com/homenews/administration/6287731-gop-congress-veto-override-republican-president/",
+    "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b1a327fd77f56.10644148-e1797522167221.jpeg?w=900",
+    "source": "The Hill News",
+    "feed_url": "https://thehill.com/feed/",
+    "published_at": "2026-12-17T16:14:16+00:00"
   },
-  "video": "output/20261217_082352_Congress_Clears_Veterans_Bill_After_Bitter_Funding_Fight.mp4",
-  "caption": "Congress Clears Veterans Bill After Bitter Funding Fight\n\nWatch the latest update from World Pulse Daily.\n\n#WorldPulseDaily #USNews #WorldNews #BreakingNews #NewsUpdate #LatestNews",
+  "video": "output/20261217_163734_When_did_a_GOP_Congress_last_override_a_Republican_president_s_veto.mp4",
+  "caption": "When did a GOP Congress last override a Republican president’s veto?\n\nWatch the latest update from World Pulse Daily.\n\n#WorldPulseDaily #USNews #WorldNews #BreakingNews #NewsUpdate #LatestNews",
   "telegram": null
 }
