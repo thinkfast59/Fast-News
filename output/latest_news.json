@@ -1,15 +1,15 @@
 {
   "news": {
-    "id": "67ca0f6e045acd635d1353760f537230f56f4039ba342db42f6dc9542cd7c39e",
-    "title": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
-    "summary": "The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.",
-    "link": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
-    "image_url": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-OZ-Royalcommission-jkcv/18int-OZ-Royalcommission-jkcv-mediumSquareAt3X.jpg",
-    "source": "NYT > World News",
-    "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-    "published_at": "2026-12-18T06:16:22+00:00"
+    "id": "de3b0192f03307d037ad94c889898acfdae0aa22d55d3e481a5e3b476bea85d5",
+    "title": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+    "summary": "",
+    "link": "https://www.channelnewsasia.com/business/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-key-choices-6726351",
+    "image_url": "https://dam.mediacorp.sg/image/upload/s--oroAP34---/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-18T211338Z_2_LYNXNPEMBH1Z8_RTROPTP_3_OPENAI-CHINA.JPG?itok=2pVUa5qB",
+    "source": "Latest News",
+    "feed_url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml",
+    "published_at": "2026-12-18T21:13:38+00:00"
   },
-  "video": "output/20261218_080523_Australia_Inquiry_Finds_Flawed_Process_Allowed_Bondi_Gunmen_to_Obtain_Forearms.mp4",
-  "caption": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms\n\nWatch the latest update from World Pulse Daily.\n\n#WorldPulseDaily #USNews #WorldNews #BreakingNews #NewsUpdate #LatestNews",
+  "video": "output/20261218_215814_OpenAI_says_its_researchers_often_can_t_tell_what_their_AI_tools_decided_even_on.mp4",
+  "caption": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices\n\nWatch the latest update from World Pulse Daily.\n\n#WorldPulseDaily #USNews #WorldNews #BreakingNews #NewsUpdate #LatestNews",
   "telegram": null
 }
