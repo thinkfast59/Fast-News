@@ -1,15 +1,15 @@
 {
   "news": {
-    "id": "b9ace03066eb9bb0e3401e3f2564ae74780c1ea0023f40747d2be2f7cf50a26c",
-    "title": "SpaceX says Starlink was extensively used by unauthorized drones in Ukraine",
-    "summary": "",
-    "link": "https://www.channelnewsasia.com/business/spacex-says-starlink-was-extensively-used-unauthorized-drones-in-ukraine-6734581",
-    "image_url": "https://dam.mediacorp.sg/image/upload/s--FfGIPKpV--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-23T161352Z_2_LYNXMPEMBM19W_RTROPTP_3_SPACEX-AI-ARIZONA.JPG?itok=YS3QCnIH",
-    "source": "Latest News",
-    "feed_url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml",
-    "published_at": "2026-12-23T16:05:52+00:00"
+    "id": "8aed8fe31ef265bdaef38cabf973d1de273668cb3e900e9d140bcae43204abd7",
+    "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+    "summary": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.",
+    "link": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+    "image_url": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-lebanon-new1-mpkv/23int-lebanon-new1-mpkv-mediumSquareAt3X.jpg",
+    "source": "NYT > World News",
+    "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+    "published_at": "2026-12-23T20:25:24+00:00"
   },
-  "video": "output/20261223_172103_SpaceX_says_Starlink_was_extensively_used_by_unauthorized_drones_in_Ukraine.mp4",
-  "caption": "SpaceX says Starlink was extensively used by unauthorized drones in Ukraine\n\nWatch the latest update from World Pulse Daily.\n\n#WorldPulseDaily #USNews #WorldNews #BreakingNews #NewsUpdate #LatestNews",
+  "video": "output/20261223_225441_Protests_Bring_Beirut_to_Near_Standstill_as_Hezbollah_Supporters_Escalate_Govern.mp4",
+  "caption": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff\n\nWatch the latest update from World Pulse Daily.\n\n#WorldPulseDaily #USNews #WorldNews #BreakingNews #NewsUpdate #LatestNews",
   "telegram": null
 }
