@@ -1,15 +1,15 @@
 {
   "news": {
-    "id": "877af38c3a9c83cfc6c5790374a1ed2a513cbe3d9c7093db316f5716367f06a5",
-    "title": "Merry Federal Holiday!",
-    "summary": "A Pew Research Center study reveals that while many Americans continue to celebrate Christmas through religious services and traditions, there is a growing trend toward secularization and commercialism during the holiday season.",
-    "link": "https://thehill.com/opinion/congress-blog/religious-rights/6300339-christmas-secularization-pew-study/",
-    "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP25339150181424.jpg?w=900",
-    "source": "The Hill News",
-    "feed_url": "https://thehill.com/feed/",
-    "published_at": "2026-12-25T13:00:00+00:00"
+    "id": "b0b13f932cec7c01db1fa4157de6fced2bef51b747f800b905a5dbcd188e0764",
+    "title": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
+    "summary": "President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.",
+    "link": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
+    "image_url": "https://static01.nyt.com/images/2026/12/25/multimedia/25dc-florida-man-top-tkfp/25dc-florida-man-top-tkfp-mediumSquareAt3X.jpg",
+    "source": "NYT > U.S. > Politics",
+    "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
+    "published_at": "2026-12-25T19:21:28+00:00"
   },
-  "video": "output/20261225_173529_Merry_Federal_Holiday.mp4",
-  "caption": "Merry Federal Holiday!\n\nWatch the latest update from World Pulse Daily.\n\n#WorldPulseDaily #USNews #WorldNews #BreakingNews #NewsUpdate #LatestNews",
+  "video": "output/20261225_225026_Inside_Trump_s_Mar-a-Lago_a_World_Outside_Washington_s_Reality.mp4",
+  "caption": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality\n\nWatch the latest update from World Pulse Daily.\n\n#WorldPulseDaily #USNews #WorldNews #BreakingNews #NewsUpdate #LatestNews",
   "telegram": null
 }
