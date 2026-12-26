@@ -1,15 +1,15 @@
 {
   "news": {
-    "id": "b0b13f932cec7c01db1fa4157de6fced2bef51b747f800b905a5dbcd188e0764",
-    "title": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
-    "summary": "President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.",
-    "link": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
-    "image_url": "https://static01.nyt.com/images/2026/12/25/multimedia/25dc-florida-man-top-tkfp/25dc-florida-man-top-tkfp-mediumSquareAt3X.jpg",
-    "source": "NYT > U.S. > Politics",
-    "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
-    "published_at": "2026-12-25T19:21:28+00:00"
+    "id": "879e4004c4a81f68daced4edb003eb6f8faa5722563588256dd78d516e52b395",
+    "title": "US Navy warship spotted off the coast of Cuba",
+    "summary": "A U.S. Navy warship was spotted off the coast of Cuba Thursday, a social media video showed, raising concerns that an American military operation could commence against the country in the coming days. A social video verified by Reuters was captured by passengers on a cruise ship, showing the USS Hershel “Woody” Williams — a…",
+    "link": "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/",
+    "image_url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP21162694860096-e1798257635620.jpg?w=900",
+    "source": "The Hill News",
+    "feed_url": "https://thehill.com/feed/",
+    "published_at": "2026-12-26T04:09:33+00:00"
   },
-  "video": "output/20261225_225026_Inside_Trump_s_Mar-a-Lago_a_World_Outside_Washington_s_Reality.mp4",
-  "caption": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality\n\nWatch the latest update from World Pulse Daily.\n\n#WorldPulseDaily #USNews #WorldNews #BreakingNews #NewsUpdate #LatestNews",
+  "video": "output/20261226_085622_US_Navy_warship_spotted_off_the_coast_of_Cuba.mp4",
+  "caption": "US Navy warship spotted off the coast of Cuba\n\nWatch the latest update from World Pulse Daily.\n\n#WorldPulseDaily #USNews #WorldNews #BreakingNews #NewsUpdate #LatestNews",
   "telegram": null
 }
