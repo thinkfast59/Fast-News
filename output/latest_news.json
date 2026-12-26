@@ -1,15 +1,15 @@
 {
   "news": {
-    "id": "4ca2916440ab9eb84ba3058979c04a40326eeffec0a720da2be83e63bcd65b91",
-    "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
-    "summary": "Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.",
-    "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
-    "image_url": "https://static01.nyt.com/images/2026/12/14/multimedia/00int-deportations-01-pvtj/00int-deportations-01-pvtj-mediumSquareAt3X.jpg",
-    "source": "NYT > U.S. > Politics",
-    "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
-    "published_at": "2026-12-26T15:36:06+00:00"
+    "id": "87a85563c61d8931b543d2528f8258235dcb11dfa7f0b7725c023dabd2a08798",
+    "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+    "summary": "The 48-hour truce, the first of three planned with U.S. backing over the holidays, officially ended at 21:01 GMT on Friday. Mayor Vitali Klitschko reported the attack on Kyiv an hour later.",
+    "link": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
+    "image_url": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-26T092116Z_1584738392_RC2KFPAK2XWB_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV-1024x683.jpg",
+    "source": "PBS News Hour - The Latest",
+    "feed_url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+    "published_at": "2026-12-26T19:14:07+00:00"
   },
-  "video": "output/20261226_162312_How_Trump_Found_a_U_N_Partner_for_His_Deportation_Campaign.mp4",
-  "caption": "How Trump Found a U.N. Partner for His Deportation Campaign\n\nWatch the latest update from World Pulse Daily.\n\n#WorldPulseDaily #USNews #WorldNews #BreakingNews #NewsUpdate #LatestNews",
+  "video": "output/20261226_214523_Russia_hits_Kyiv_with_missiles_after_Christmas_truce_ends_killing_1.mp4",
+  "caption": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1\n\nWatch the latest update from World Pulse Daily.\n\n#WorldPulseDaily #USNews #WorldNews #BreakingNews #NewsUpdate #LatestNews",
   "telegram": null
 }
