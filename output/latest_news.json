@@ -1,15 +1,15 @@
 {
   "news": {
-    "id": "7963c1f0698c8cef3eb42e065fcdc3302149997e51330ebf1de93bf501ec72dc",
-    "title": "Shooting at northern California Sikh temple leaves 6 hospitalized",
-    "summary": "Police say a shooting at a Sikh temple in northern California has left six people hospitalized",
-    "link": "https://abcnews.com/US/wireStory/shooting-northern-california-sikh-temple-leaves-6-hospitalized-139203780",
-    "image_url": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_992.jpg",
-    "source": "ABC News: US",
-    "feed_url": "https://abcnews.go.com/abcnews/usheadlines",
-    "published_at": "2026-12-28T08:17:24+00:00"
+    "id": "a6ddc922032dec5dd4533a93a2abb069c6e537b6622fd5f90f74f5075261c7df",
+    "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
+    "summary": "President Trump has said twice that Taiwan is a part of China. That goes against a half-century of U.S. policy and reinforces the Chinese Communist Party’s claims to the democratic island.",
+    "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
+    "image_url": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-trump-taiwan-tlqj/28dc-trump-taiwan-tlqj-mediumSquareAt3X.jpg",
+    "source": "NYT > U.S. > Politics",
+    "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
+    "published_at": "2026-12-28T19:57:29+00:00"
   },
-  "video": "output/20261228_094146_Shooting_at_northern_California_Sikh_temple_leaves_6_hospitalized.mp4",
-  "caption": "Shooting at northern California Sikh temple leaves 6 hospitalized\n\nWatch the latest update from World Pulse Daily.\n\n#WorldPulseDaily #USNews #WorldNews #BreakingNews #NewsUpdate #LatestNews",
+  "video": "output/20261228_205617_Trump_s_Remarks_on_Taiwan_Hint_at_Major_Policy_Change.mp4",
+  "caption": "Trump’s Remarks on Taiwan Hint at Major Policy Change\n\nWatch the latest update from World Pulse Daily.\n\n#WorldPulseDaily #USNews #WorldNews #BreakingNews #NewsUpdate #LatestNews",
   "telegram": null
 }
