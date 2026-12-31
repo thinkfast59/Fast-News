@@ -1,15 +1,15 @@
 {
   "news": {
-    "id": "9c8c7e353072c4bef47f4835dcc46148fc73d4e5954ea28c8843016e7d7b4503",
-    "title": "Massive winter storm slams Southern California after bringing blizzards to mountains",
-    "summary": "A massive winter storm is slamming Southern California after bringing flash flooding to the San Francisco Bay Area and the state’s central coast",
-    "link": "https://abcnews.com/US/wireStory/massive-winter-storm-slams-southern-california-after-bringing-139276351",
-    "image_url": "https://i.abcnewsfe.com/a/51dd6b42-b4d2-4a25-940e-92b5beda4666/wirestory_b3f3794cac154266e826daae489be130_16x9.jpg?w=1600",
-    "source": "ABC News: US",
-    "feed_url": "https://abcnews.go.com/abcnews/usheadlines",
-    "published_at": "2026-12-31T08:18:42+00:00"
+    "id": "59a57ee2cd942e127ac8a9a8c875b0c8d2d9f6c609c2774ecb888ef24f5d3072",
+    "title": "Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court",
+    "summary": "In his annual year-end report, Chief Justice Roberts drew on history to insist that the judiciary deserves respect from the other branches.",
+    "link": "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html",
+    "image_url": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-scotus-mktv/31dc-scotus-mktv-mediumSquareAt3X.jpg",
+    "source": "NYT > U.S. > Politics",
+    "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
+    "published_at": "2026-12-31T23:09:09+00:00"
   },
-  "video": "output/20261231_093336_Massive_winter_storm_slams_Southern_California_after_bringing_blizzards_to_mount.mp4",
-  "caption": "Massive winter storm slams Southern California after bringing blizzards to mountains\n\nWatch the latest update from World Pulse Daily.\n\n#WorldPulseDaily #USNews #WorldNews #BreakingNews #NewsUpdate #LatestNews",
+  "video": "output/20261231_233035_Chief_Justice_Warns_of_Inappropriate_Political_Influence_Over_Supreme_Court.mp4",
+  "caption": "Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court\n\nWatch the latest update from World Pulse Daily.\n\n#WorldPulseDaily #USNews #WorldNews #BreakingNews #NewsUpdate #LatestNews",
   "telegram": null
 }
