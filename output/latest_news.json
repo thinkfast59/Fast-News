@@ -1,15 +1,15 @@
 {
   "news": {
-    "id": "735c7de07f9b9b8a4bc6f164a364e86cf3a593ed12fbc983afeafe4b8953ee2b",
-    "title": "How One Democrat Overcame Attacks on Transgender Issues",
-    "summary": "In 2024, Sherrod Brown of Ohio lost his Senate seat amid a barrage of ads assailing his support for trans rights. In 2026, he found a new approach.",
-    "link": "https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html",
-    "image_url": "https://static01.nyt.com/images/2026/12/30/multimedia/30pol-trans-mcvw/30pol-trans-mcvw-mediumSquareAt3X.jpg",
+    "id": "987d3fedf9cfc7a0ec7194adf1e9bade61de73f074e41ba3e3aa92285da5364a",
+    "title": "JetBlue Plane Lands With Collapsed Nose Gear at Florida Airport",
+    "summary": "Passengers were evacuated from the aircraft after it came to rest at the Fort Lauderdale-Hollywood International Airport on Friday evening.",
+    "link": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+    "image_url": "https://static01.nyt.com/images/2027/01/01/multimedia/01xp-jet-blue/01xp-jet-blue-mediumSquareAt3X.jpg",
     "source": "NYT > U.S. News",
     "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml",
-    "published_at": "2027-01-01T16:33:26+00:00"
+    "published_at": "2027-01-01T23:12:17+00:00"
   },
-  "video": "output/20270101_182514_How_One_Democrat_Overcame_Attacks_on_Transgender_Issues.mp4",
-  "caption": "How One Democrat Overcame Attacks on Transgender Issues\n\nWatch the latest update from World Pulse Daily.\n\n#WorldPulseDaily #USNews #WorldNews #BreakingNews #NewsUpdate #LatestNews",
+  "video": "output/20270101_234236_JetBlue_Plane_Lands_With_Collapsed_Nose_Gear_at_Florida_Airport.mp4",
+  "caption": "JetBlue Plane Lands With Collapsed Nose Gear at Florida Airport\n\nWatch the latest update from World Pulse Daily.\n\n#WorldPulseDaily #USNews #WorldNews #BreakingNews #NewsUpdate #LatestNews",
   "telegram": null
 }
