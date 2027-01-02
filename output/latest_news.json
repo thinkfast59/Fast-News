@@ -1,15 +1,15 @@
 {
   "news": {
-    "id": "987d3fedf9cfc7a0ec7194adf1e9bade61de73f074e41ba3e3aa92285da5364a",
-    "title": "JetBlue Plane Lands With Collapsed Nose Gear at Florida Airport",
-    "summary": "Passengers were evacuated from the aircraft after it came to rest at the Fort Lauderdale-Hollywood International Airport on Friday evening.",
-    "link": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
-    "image_url": "https://static01.nyt.com/images/2027/01/01/multimedia/01xp-jet-blue/01xp-jet-blue-mediumSquareAt3X.jpg",
-    "source": "NYT > U.S. News",
-    "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml",
-    "published_at": "2027-01-01T23:12:17+00:00"
+    "id": "dada6aad943330f9c8f924241e384fe0c3645e198a0863d8036b86d287fe89a0",
+    "title": "CNA Now: US-Iran strikes - Middle East on edge as conflict escalates",
+    "summary": "Renewed US-Israeli strikes on Iran have reignited a nearly year-old war, with Tehran launching retaliatory missile and drone attacks across the Middle East.",
+    "link": "https://www.channelnewsasia.com/world/us-iran-strikes-middle-east-live-6746586",
+    "image_url": "https://dam.mediacorp.sg/image/upload/s--1MtInkXP--/c_crop,h_258,w_459,x_1,y_295/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2027-01-02T042517Z_1_LYNXMPEN0105Y_RTROPTP_3_IRAN-CRISIS.JPG?itok=n_m2ZkEh",
+    "source": "Latest News",
+    "feed_url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml",
+    "published_at": "2027-01-02T07:35:15+00:00"
   },
-  "video": "output/20270101_234236_JetBlue_Plane_Lands_With_Collapsed_Nose_Gear_at_Florida_Airport.mp4",
-  "caption": "JetBlue Plane Lands With Collapsed Nose Gear at Florida Airport\n\nWatch the latest update from World Pulse Daily.\n\n#WorldPulseDaily #USNews #WorldNews #BreakingNews #NewsUpdate #LatestNews",
+  "video": "output/20270102_093312_CNA_Now_US-Iran_strikes_-_Middle_East_on_edge_as_conflict_escalates.mp4",
+  "caption": "CNA Now: US-Iran strikes - Middle East on edge as conflict escalates\n\nWatch the latest update from World Pulse Daily.\n\n#WorldPulseDaily #USNews #WorldNews #BreakingNews #NewsUpdate #LatestNews",
   "telegram": null
 }
